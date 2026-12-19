@@ -1,21 +1,54 @@
 {
   "office": {
-    "name": "",
-    "ceo": "",
+    "name": "유명(02-917-4600)공인중개사사무소",
+    "ceo": "김유진",
     "position": "대표 공인중개사",
-    "phone": "",
-    "mobile": "",
-    "regNo": "",
-    "bizNo": "",
-    "address": "",
+    "phone": "02-917-4600",
+    "mobile": "010-5695-8871",
+    "regNo": "92300000-1727",
+    "bizNo": "209-06-84410",
+    "address": "서울특별시 성북구 길음로9길 50 길음뉴타운 래미안9단지 상가동 102호",
     "kakao": "",
     "slogan": "",
     "callMobile": true,
-    "logo": "",
-    "photo": ""
+    "logo": "KakaoTalk_20260908_180952982_02.jpg",
+    "photo": "KakaoTalk_20261218_125726322.png"
   },
-  "area": "",
-  "color": "#1f5fd1",
-  "regions": [],
-  "groups": []
+  "area": "길음뉴타운.정릉.돈암",
+  "color": "#f2b705",
+  "regions": [
+    {
+      "code": "11290",
+      "name": "서울 성북구"
+    }
+  ],
+  "groups": [
+    {
+      "name": "돈암",
+      "code": "11290",
+      "dongs": [
+        "돈암동"
+      ]
+    },
+    {
+      "name": "길음",
+      "code": "11290",
+      "dongs": [
+        "길음동"
+      ]
+    },
+    {
+      "name": "정릉",
+      "code": "11290",
+      "dongs": [
+        "정릉동"
+      ]
+    }
+  ],
+  "news": {
+    "extra": [
+      "길음역",
+      "길음뉴타운"
+    ]
+  }
 }
